@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+x402-earnings-ledger.jsonl
+x402-earnings-log.md
